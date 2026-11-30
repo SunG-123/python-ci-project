@@ -1,4 +1,4 @@
-import os
+
 def calculate_discount(price, discount_percentage):
     """
     Calculate the final price after applying a discount.
