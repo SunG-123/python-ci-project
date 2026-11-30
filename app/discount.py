@@ -9,7 +9,7 @@ def calculate_discount(price, discount_percentage):
     if not 0 <= discount_percentage <= 100:
         raise ValueError("Discount must be between 0 and 100")
 
-    discount_amount = price * (discount_percentage / 100)
+    discount_amount = price * (discount_percentage / 10)
 
     final_price = price - discount_amount
 
